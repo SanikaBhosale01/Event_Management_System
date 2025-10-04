@@ -1,0 +1,81 @@
+/* src/components/Header.css */
+
+.site-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #222;
+  padding: 15px 40px;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Left logo */
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.logo:hover {
+  color: #4cafef;
+}
+
+/* Navigation */
+/* Navigation */
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* reduced gap between nav links */
+}
+
+.nav-item {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s, border-bottom 0.3s;
+  padding-bottom: 2px;
+}
+
+/* Hover and active effect */
+.nav-item:hover,
+.nav-item.active {
+  color: #4cafef;
+  border-bottom: 2px solid #4cafef;
+}
+
+/* Optional: ensure nav stays on the left */
+.site-header .header-nav {
+  margin-left: 0; /* remove any extra spacing if present */
+}
+
+
+/* Welcome text */
+.welcome {
+  margin-left: 15px;
+  font-size: 0.95rem;
+  color: #ddd;
+    font-style: italic;
+}
+
+/* Logout button */
+.logout-btn {
+  margin-left: 15px;
+  background: #ff5252;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  color: white;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.logout-btn:hover {
+  background: #e03e3e;
+}

@@ -1,0 +1,109 @@
+/* Container */
+.add-event-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  min-height: calc(100vh - 140px); /* leaves space for sticky header/footer */
+}
+
+/* Title */
+.add-event-container h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #222;
+  text-align: center;
+  font-weight: 600;
+  position: relative;
+}
+
+.add-event-container h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #007bff;
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+/* Form */
+.event-form {
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+
+.event-form:hover {
+  transform: translateY(-4px);
+}
+
+/* Labels */
+.event-form label {
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #444;
+  font-size: 15px;
+}
+
+/* Inputs and Textarea */
+.event-form input,
+.event-form textarea,
+.event-form select {
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 15px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.event-form input:focus,
+.event-form textarea:focus,
+.event-form select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.4);
+}
+
+/* File input */
+.event-form input[type="file"] {
+  padding: 8px;
+  background: #f8f9fa;
+  border: 1px dashed #999;
+  cursor: pointer;
+  transition: border-color 0.3s;
+}
+
+.event-form input[type="file"]:hover {
+  border-color: #007bff;
+}
+
+/* Submit button */
+.submit-btn {
+    width: 450px;
+  background: #4a4949;
+  color: white;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(135deg, #0056b3, #004085);
+  transform: scale(1.03);
+}

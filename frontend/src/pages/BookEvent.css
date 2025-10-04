@@ -1,0 +1,102 @@
+/* Container */
+.book-event-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #f9fafc, #eef1f6);
+  min-height: calc(100vh - 140px); /* adjusts if you have sticky header/footer */
+}
+
+/* Heading */
+.book-event-container h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #222;
+  font-weight: 600;
+  text-align: center;
+  position: relative;
+}
+
+.book-event-container h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  background: #28a745;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Card */
+.book-event-card {
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  width: 100%;
+  max-width: 480px;
+  transition: transform 0.3s ease;
+}
+
+.book-event-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Form Layout */
+.book-event-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+.book-event-card label {
+  margin-bottom: 15px;
+  font-weight: 500;
+  color: #444;
+  font-size: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Inputs & Select */
+.book-event-card input,
+.book-event-card select {
+  padding: 12px 14px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 15px;
+  width: 450px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #fafafa;
+}
+
+.book-event-card input:focus,
+.book-event-card select:focus {
+  outline: none;
+  border-color: #28a745;
+  box-shadow: 0 0 6px rgba(40, 167, 69, 0.4);
+  background: #fff;
+}
+
+/* Submit button */
+.book-event-card button {
+    width: 450px;
+  margin-top: 20px;
+  padding: 14px 20px;
+ background: #4a4949;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.book-event-card button:hover {
+  background: linear-gradient(135deg, #218838, #19692c);
+  transform: scale(1.03);
+}

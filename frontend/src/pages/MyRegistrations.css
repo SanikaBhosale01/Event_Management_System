@@ -1,0 +1,45 @@
+/* src/components/MyRegistrations.css */
+.registrations-container {
+    height: 600px;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.registrations-container h2 {
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.registrations-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.registrations-table th,
+.registrations-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+.registrations-table th {
+  background: #222;
+  color: white;
+}
+
+.cancel-btn {
+  background: #ff5252;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cancel-btn:hover {
+  background: #e03e3e;
+}
